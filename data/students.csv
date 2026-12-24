@@ -1,0 +1,7 @@
+student_name, email, class, teacher, exam, score
+Amy Test, amy@example.com, Maths A, Mr Demo, Algebra 1, 78
+Ben Test, ben@example.com, Maths A, Mr Demo, Algebra 1, 64
+Ben Test, ben@example.com, Maths A, Mr Demo, Algebra 1, 64
+Amy Test, AMY@example.com, Science B, Ms Sample, Cells, 85
+Cara Test, , Science B, Ms Sample, Cells, 91
+Dan Test, dan@example.com, Science B, Ms Sample, Cells, absent
